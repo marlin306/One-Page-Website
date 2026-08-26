@@ -1,0 +1,82 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My One-Page Website</title>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#gallery">Pictures</a> |
+        <a href="#video">Video</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to My One-Page Website</h1>
+        <p>
+            Welcome to my website! This page is created as part of my HTML
+            and CSS project. Here you can learn more about my website,
+            view pictures, watch a video, and contact me.
+        </p>
+    </section>
+
+    <!-- Pictures Section -->
+    <section id="gallery">
+        <h2>Pictures</h2>
+        <p>Here are some pictures featured on my website.</p>
+
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=500&q=80"
+             alt="Beautiful mountain landscape"
+             width="300">
+
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=80"
+             alt="Beautiful beach"
+             width="300">
+    </section>
+
+    <!-- Video Section -->
+    <section id="video">
+        <h2>Featured Video</h2>
+        <p>Watch this video to learn more and enjoy the content.</p>
+
+        <iframe width="560"
+                height="315"
+                src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                title="Featured video"
+                allowfullscreen>
+        </iframe>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+            <label for="message">Message:</label><br>
+            <input type="text" id="message" name="message" placeholder="Enter your message"><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My One-Page Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+```
